@@ -1,0 +1,64 @@
+# OS and editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IntelliJ / Android Studio / VS Code
+.idea/
+.vscode/
+**/.vs/
+*.iml
+*.ipr
+*.iws
+
+# Gradle / Android
+.gradle/
+local.properties
+**/.externalNativeBuild/
+**/.cxx/
+**/captures/
+**/build/
+app/release/
+
+# Kotlin/Java artifacts
+*.class
+*.log
+
+# Flutter / Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub/
+**/.pub-cache/
+**/.metadata
+**/coverage/
+**/doc/api/
+
+# Flutter generated platform files
+**/android/local.properties
+**/android/key.properties
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Pods/
+**/ios/.symlinks/
+**/macos/Flutter/ephemeral/
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+
+# Firebase / secrets (keep templates only)
+**/google-services.json
+**/GoogleService-Info.plist
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+
+# Keep dependency lockfiles for app reproducibility
+!**/pubspec.lock
